@@ -1,0 +1,1555 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+html, body{
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body{
+    background-color: #0F1A17;
+    color: #F3EBDD;
+
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/*hero*/
+
+.hero{
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/*vidwo*/
+
+.hero-video{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(5, 12, 8, 0.65);
+}
+
+/*navbar*/
+
+nav{
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 60px;
+
+    background-color: rgba(58, 95, 76, 0.85);
+}
+
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo img{
+    width: 70px;
+}
+
+.logo span{
+    font-family: 'Uncial Antiqua', cursive;
+    font-size: 3rem;
+    color: #D7C8A2;
+}
+/*menu*/
+
+nav ul{
+    display: flex;
+    gap: 40px;
+
+    list-style: none;
+}
+
+nav a{
+    text-decoration: none;
+
+    color: #F3EBDD;
+
+    font-size: 1.5rem;
+
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #D7C8A2;
+}
+
+
+.hero-content{
+    position: relative;
+    z-index: 2;
+
+    height: 80%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+/*tit*/
+
+.hero-content h1{
+    font-family: 'Uncial Antiqua', cursive;
+
+    font-size: 7rem;
+
+    color: #B08A57;
+
+    margin-bottom: 40px;
+}
+
+/*texto*/
+
+.hero-content p{
+    font-family: 'Uncial Antiqua', cursive;
+
+    font-size: 3rem;
+
+    line-height: 1.5;
+
+    color: #F3EBDD;
+
+    text-shadow: 3px 3px 6px black;
+
+    margin-bottom: 50px;
+}
+
+.hero-content span{
+    font-size: 2rem;
+
+    letter-spacing: 3px;
+
+    color: #D7C8A2;
+}
+
+/*inf*/
+
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+
+    padding: 120px 10%;
+
+    background-color: #10201B;
+}
+
+.about-image img{
+    width: 500px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.about-text{
+    max-width: 600px;
+}
+
+.about-text h2{
+    font-family: 'Uncial Antiqua', cursive;
+
+    font-size: 3rem;
+
+    color: #B08A57;
+
+    margin-bottom: 30px;
+}
+
+.about-text p{
+    font-size: 1.5rem;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+
+    color: #F3EBDD;
+}
+
+/*activid*/
+
+.activities{
+    padding: 120px 10%;
+
+    background-color: #0B1411;
+
+    text-align: center;
+}
+
+.activities h2{
+    font-family: 'Uncial Antiqua', cursive;
+
+    font-size: 3.5rem;
+
+    color: #B08A57;
+
+    margin-bottom: 70px;
+}
+
+/*cards*/
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+
+    flex-wrap: wrap;
+
+    align-items: flex-start;
+}
+
+.card{
+    width: 280px;
+
+    background-color: #163126;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    transition: 0.4s;
+
+    cursor: pointer;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card summary{
+    list-style: none;
+}
+
+.card summary::-webkit-details-marker{
+    display: none;
+}
+
+/*info*/
+
+.card-info{
+    padding: 0 25px 25px 25px;
+
+    font-size: 1.2rem;
+
+    line-height: 1.6;
+
+    color: #F3EBDD;
+}
+
+.card img{
+    width: 100%;
+    height: 350px;
+
+    object-fit: cover;
+}
+
+.card h3{
+    padding: 25px;
+
+    font-size: 1.7rem;
+
+    color: #F3EBDD;
+
+    min-height: 120px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+/*ubi*/
+
+.location{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+
+    padding: 120px 10%;
+
+    background-color: #10201B;
+
+    flex-wrap: wrap;
+}
+
+
+.location-text li{
+    margin-bottom: 15px;
+
+    font-size: 1.3rem;
+
+    letter-spacing: 1px;
+}
+.location-text i{
+    color: #B08A57;
+
+    margin-right: 12px;
+
+    width: 20px;
+}
+.location-text h2{
+    font-family: 'Uncial Antiqua', cursive;
+
+    font-size: 3rem;
+
+    color: #B08A57;
+
+    margin-bottom: 30px;
+}
+
+.location-text p{
+    font-size: 1.4rem;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+.location-text ul{
+    list-style: none;
+}
+
+.location-text li{
+    margin-bottom: 15px;
+
+    font-size: 1.3rem;
+}
+
+/*mapa*/
+
+.location-map{
+    flex: 1;
+    min-width: 350px;
+}
+
+.location-map iframe{
+    width: 100%;
+    height: 450px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+/*faq*/
+
+.faq{
+    padding: 120px 10%;
+
+    background-color: #0B1411;
+}
+
+.faq h2{
+    font-family: 'Uncial Antiqua', cursive;
+
+    font-size: 3rem;
+
+    color: #B08A57;
+
+    text-align: center;
+
+    margin-bottom: 70px;
+}
+
+.faq-container{
+    max-width: 1000px;
+
+    margin: auto;
+}
+
+.faq-item{
+    background-color: #163126;
+
+    margin-bottom: 25px;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.faq-item summary{
+    padding: 25px 35px;
+
+    cursor: pointer;
+
+    list-style: none;
+
+    font-size: 1.8rem;
+
+    font-weight: 700;
+
+    color: #F3EBDD;
+}
+
+.faq-item summary::-webkit-details-marker{
+    display: none;
+}
+
+.faq-item p{
+    padding: 0 35px 30px 35px;
+
+    font-size: 1.3rem;
+
+    line-height: 1.7;
+
+    font-weight: 300;
+
+    color: #D9D3C3;
+}
+
+.tickets{
+    padding: 120px 10%;
+
+    background-color: #10201B;
+
+    text-align: center;
+}
+
+.tickets h2{
+    font-family: 'Uncial Antiqua', cursive;
+
+    font-size: 3.5rem;
+
+    color: #B08A57;
+
+    margin-bottom: 70px;
+}
+
+.ticket-container{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+
+    flex-wrap: wrap;
+}
+
+.ticket-card{
+    background-color: #163126;
+
+    padding: 50px;
+
+    width: 350px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+.featured{
+    border: 2px solid #B08A57;
+}
+
+.ticket-card h3{
+    font-size: 2rem;
+
+    margin-bottom: 25px;
+
+    color: #F3EBDD;
+}
+
+.price{
+    font-size: 3rem;
+
+    color: #B08A57;
+
+    margin-bottom: 25px;
+}
+
+.ticket-card p{
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+.ticket-btn{
+    display: inline-block;
+
+    text-decoration: none;
+
+    background-color: #B08A57;
+
+    color: #10201B;
+
+    padding: 15px 35px;
+
+    font-size: 1.1rem;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.ticket-btn:hover{
+    transform: scale(1.05);
+}
+
+/*cont*/
+
+.contact{
+    padding: 120px 10%;
+
+    background-color: #0B1411;
+
+    text-align: center;
+}
+
+.contact h2{
+    font-family: 'Uncial Antiqua', cursive;
+
+    font-size: 3.5rem;
+
+    color: #B08A57;
+
+    margin-bottom: 70px;
+}
+
+.contact-form{
+    max-width: 800px;
+
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    background-color: #163126;
+
+    border: 1px solid #2E5745;
+
+    padding: 20px;
+
+    color: #F3EBDD;
+
+    font-size: 1.1rem;
+
+    border-radius: 10px;
+
+    outline: none;
+}
+
+.contact-form textarea{
+    min-height: 180px;
+
+    resize: none;
+}
+
+.contact-form button{
+    background-color: #B08A57;
+
+    color: #10201B;
+
+    border: none;
+
+    padding: 18px;
+
+    font-size: 1.1rem;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.contact-form button:hover{
+    transform: scale(1.03);
+}
+
+.success-message{
+    margin-top: 20px;
+
+    color: #B08A57;
+
+    font-size: 1.3rem;
+
+    display: none;
+}
+
+.socials{
+    margin-top: 50px;
+
+    display: flex;
+    justify-content: center;
+
+    gap: 40px;
+}
+
+.socials a{
+    color: #B08A57;
+
+    text-decoration: none;
+
+    font-size: 1.3rem;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    transition: 0.3s;
+}
+
+.socials a:hover{
+    transform: translateY(-3px);
+
+    color: #F3EBDD;
+}
+
+footer{
+    background-color: #08100D;
+
+    width: 100vw;
+
+    margin-left: calc(-50vw + 50%);
+
+    padding: 80px 0 40px;
+
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-logo,
+.footer-links,
+.footer-socials,
+footer p{
+    width: 100%;
+}
+
+
+.footer-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 40px;
+}
+
+.footer-logo img{
+    width: 70px;
+}
+
+.footer-logo h3{
+    font-family: 'Uncial Antiqua', cursive;
+
+    font-size: 2.5rem;
+
+    color: #D7C8A2;
+}
+
+.footer-links{
+    display: flex;
+    justify-content: center;
+
+    gap: 35px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 40px;
+}
+
+.footer-links a{
+    text-decoration: none;
+
+    color: #F3EBDD;
+
+    font-size: 1.2rem;
+
+    transition: 0.3s;
+}
+
+.footer-links a:hover{
+    color: #B08A57;
+}
+
+.footer-socials{
+    display: flex;
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-bottom: 40px;
+}
+
+.footer-socials a{
+    color: #B08A57;
+
+    font-size: 1.8rem;
+
+    transition: 0.3s;
+}
+
+.footer-socials a:hover{
+    color: #F3EBDD;
+
+    transform: translateY(-3px);
+}
+
+footer p{
+    color: #7E8B84;
+
+    letter-spacing: 2px;
+
+    font-size: 1rem;
+}
+
+/*tienda*/
+
+.store-hero{
+    padding: 120px 10%;
+    text-align: center;
+    background-color: #10201B;
+}
+
+.store-hero h1{
+    font-family: 'Uncial Antiqua', cursive;
+    font-size: 4rem;
+    color: #B08A57;
+    margin-bottom: 30px;
+}
+
+.store-hero p{
+    font-size: 1.6rem;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+
+/*entradas*/
+
+.store-tickets{
+    padding: 120px 10%;
+    background-color: #0B1411;
+    text-align: center;
+}
+
+.store-tickets h2{
+    font-family: 'Uncial Antiqua', cursive;
+    font-size: 3rem;
+    color: #B08A57;
+    margin-bottom: 60px;
+}
+
+.store-products{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+
+/*cards*/
+
+.store-card{
+    width: 350px;
+    min-height: 550px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: linear-gradient(180deg, #163126, #10201B);
+
+    border-radius: 18px;
+
+    padding: 40px;
+
+    border: 1px solid rgba(176,138,87,0.6);
+
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+
+    transition: 0.3s;
+
+    text-align: center;
+}
+
+.store-card:hover{
+    transform: translateY(-8px);
+
+    border-color: #B08A57;
+
+    box-shadow: 0 0 30px rgba(176,138,87,0.3);
+}
+
+.store-icon{
+    font-size: 3.5rem;
+    color: #B08A57;
+    margin-bottom: 30px;
+}
+
+.store-card h3{
+    font-size: 2.2rem;
+    color: #F3EBDD;
+    margin-bottom: 15px;
+}
+
+.store-price{
+    color: #B08A57;
+    font-size: 2.7rem;
+    font-family: 'Uncial Antiqua', cursive;
+    margin-bottom: 20px;
+}
+
+.divider{
+    width: 120px;
+    height: 1px;
+
+    background-color: rgba(176,138,87,.5);
+
+    margin: 0 auto 30px auto;
+}
+
+.store-card p{
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.store-card label{
+    display: block;
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    color: #D7C8A2;
+}
+
+.store-card input{
+    width: 90px;
+
+    padding: 12px;
+
+    text-align: center;
+
+    background-color: #0F1A17;
+
+    color: #F3EBDD;
+
+    border: 1px solid #B08A57;
+
+    border-radius: 8px;
+
+    font-size: 1.1rem;
+
+    margin-bottom: 25px;
+}
+
+.store-card img{
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    margin-bottom: 30px;
+}
+
+.store-btn{
+    margin-top: auto;
+
+    background-color: #B08A57;
+
+    color: #10201B;
+
+    border: none;
+
+    padding: 15px 30px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 1rem;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.store-btn:hover{
+    transform: scale(1.05);
+}
+
+
+/*merch*/
+
+.merch{
+    padding: 120px 10%;
+    background-color: #10201B;
+    text-align: center;
+}
+
+.merch h2{
+    font-family: 'Uncial Antiqua', cursive;
+    font-size: 3rem;
+    color: #B08A57;
+    margin-bottom: 60px;
+}
+
+.carousel-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.carousel-btn{
+    background: none;
+    border: none;
+
+    color: #B08A57;
+
+    font-size: 4rem;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.carousel-btn:hover{
+    color: #F3EBDD;
+    transform: scale(1.1);
+}
+
+.merch-slider{
+    width: 500px;
+
+    overflow: hidden;
+
+    display: flex;
+
+    scroll-behavior: smooth;
+}
+
+.merch-slider .store-card{
+    min-width: 100%;
+
+    max-width: 100%;
+
+    flex: 0 0 100%;
+
+    margin: 0;
+}
+
+/*checkout*/
+
+.checkout-section{
+    padding: 80px 10% 120px;
+    text-align: center;
+    background-color: #10201B;
+}
+
+.checkout-btn{
+    display: inline-block;
+
+    text-decoration: none;
+
+    background-color: #B08A57;
+
+    color: #10201B;
+
+    padding: 20px 50px;
+
+    border-radius: 10px;
+
+    font-size: 1.3rem;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.checkout-btn:hover{
+    transform: scale(1.05);
+}
+
+.slider-help{
+    margin-bottom: 40px;
+
+    color: #D7C8A2;
+
+    font-size: 1.2rem;
+}
+
+.carousel-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.merch-slider{
+    width: 500px;
+
+    overflow: hidden;
+
+    display: flex;
+
+    scroll-behavior: smooth;
+}
+
+/*checkout*/
+
+.checkout{
+    padding: 120px 10%;
+    text-align: center;
+    background-color: #10201B;
+    min-height: 100vh;
+}
+
+.checkout h1{
+    font-family: 'Uncial Antiqua', cursive;
+    font-size: 3.5rem;
+    color: #B08A57;
+    margin-bottom: 25px;
+}
+
+.checkout p{
+    font-size: 1.4rem;
+    margin-bottom: 50px;
+}
+
+.checkout-form{
+    max-width: 700px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+.checkout-form input{
+    background-color: #163126;
+
+    border: 1px solid #2E5745;
+
+    padding: 20px;
+
+    color: #F3EBDD;
+
+    font-size: 1.1rem;
+
+    border-radius: 10px;
+
+    outline: none;
+}
+
+.checkout-next{
+    margin-top: 20px;
+
+    text-decoration: none;
+
+    background-color: #B08A57;
+
+    color: #10201B;
+
+    padding: 18px;
+
+    border-radius: 10px;
+
+    font-size: 1.2rem;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.checkout-next:hover{
+    transform: scale(1.03);
+}
+
+.payment-methods{
+    margin-top: 20px;
+
+    padding: 30px;
+
+    background-color: #163126;
+
+    border-radius: 10px;
+
+    border: 1px solid #2E5745;
+}
+
+.payment-methods h3{
+    color: #B08A57;
+
+    font-size: 1.8rem;
+
+    margin-bottom: 25px;
+}
+
+.payment-options{
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    text-align: left;
+}
+
+.payment-options label{
+    font-size: 1.2rem;
+
+    color: #F3EBDD;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+/*conf*/
+
+.confirmation{
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 120px 10%;
+
+    background-color: #10201B;
+}
+
+.confirmation-card{
+    max-width: 700px;
+
+    width: 100%;
+
+    background: linear-gradient(180deg, #163126, #10201B);
+
+    padding: 60px;
+
+    border-radius: 18px;
+
+    border: 1px solid rgba(176,138,87,0.6);
+
+    text-align: center;
+}
+
+.confirmation-card h1{
+    font-family: 'Uncial Antiqua', cursive;
+
+    color: #B08A57;
+
+    font-size: 3rem;
+
+    margin-bottom: 25px;
+}
+
+.confirmation-text{
+    font-size: 1.4rem;
+
+    margin-bottom: 30px;
+}
+
+.confirmation-card h3{
+    margin: 30px 0;
+
+    color: #F3EBDD;
+
+    font-size: 2rem;
+}
+
+.confirmation-card ul{
+    list-style: none;
+
+    margin-bottom: 40px;
+}
+
+.confirmation-card li{
+    margin-bottom: 15px;
+
+    font-size: 1.3rem;
+}
+
+.total{
+    font-size: 2rem;
+
+    color: #B08A57;
+
+    margin-bottom: 40px;
+
+    font-family: 'Uncial Antiqua', cursive;
+}
+
+/*pedidos*/
+
+.orders{
+    min-height: 100vh;
+
+    padding: 120px 10%;
+
+    background-color: #10201B;
+
+    text-align: center;
+}
+
+.orders h1{
+    font-family: 'Uncial Antiqua', cursive;
+
+    font-size: 3.5rem;
+
+    color: #B08A57;
+
+    margin-bottom: 25px;
+}
+
+.orders p{
+    font-size: 1.3rem;
+
+    margin-bottom: 40px;
+}
+
+.order-card{
+    max-width: 700px;
+
+    margin: 40px auto;
+
+    background: linear-gradient(180deg, #163126, #10201B);
+
+    padding: 40px;
+
+    border-radius: 18px;
+
+    border: 1px solid rgba(176,138,87,0.6);
+
+    text-align: left;
+}
+
+.order-card h3{
+    color: #B08A57;
+
+    font-size: 2rem;
+
+    margin-bottom: 25px;
+}
+
+.order-card ul{
+    margin: 20px 0 30px 25px;
+}
+
+.order-card li{
+    margin-bottom: 10px;
+}
+
+.order-total{
+    font-family: 'Uncial Antiqua', cursive;
+
+    color: #B08A57;
+
+    font-size: 1.8rem;
+
+    margin-top: 20px;
+}
+
+.order-status{
+    display: inline-block;
+
+    margin-top: 20px;
+
+    background-color: #B08A57;
+
+    color: #10201B;
+
+    padding: 10px 20px;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+}
+
+.menu-toggle{
+    display: none;
+}
+
+/*tablet*/
+
+@media (max-width:1024px){
+
+    nav{
+        padding: 25px;
+    }
+
+    .logo span{
+        font-size: 2.2rem;
+    }
+
+    .hero-content h1{
+        font-size: 4.5rem;
+    }
+
+    .hero-content p{
+        font-size: 2rem;
+    }
+
+    .about,
+    .location{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image img{
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .location-map{
+        width: 100%;
+    }
+
+    .location-text ul{
+        padding: 0;
+    }
+
+    .store-products{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .merch-slider{
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+/*celu*/
+
+@media (max-width:768px){
+
+    /* NAVBAR */
+
+    nav{
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 20px;
+        position: relative;
+    }
+
+    .logo{
+        gap: 10px;
+    }
+
+    .logo img{
+        width: 45px;
+    }
+
+    .logo span{
+        font-size: 1.5rem;
+    }
+
+    .menu-toggle{
+        display: block;
+
+        background: none;
+        border: none;
+
+        color: #D7C8A2;
+
+        font-size: 2rem;
+
+        cursor: pointer;
+    }
+
+    nav ul{
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+
+    background-color: rgba(58,95,76,.95);
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 30px 0;
+
+    z-index: 999;
+    }
+
+    nav ul.active{
+        display: flex;
+    }
+
+    nav a{
+        font-size: 1.1rem;
+    }
+
+    .hero{
+        min-height: 100vh;
+        height: auto;
+    }
+
+    .hero-content{
+    height: calc(100vh - 90px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    padding-top: 220px;
+
+    text-align: center;
+}
+
+    .hero-content h1{
+        font-size: 2.3rem;
+        margin-bottom: 20px;
+    }
+
+    .hero-content p{
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+    }
+
+    .hero-content span{
+        font-size: 1rem;
+    }
+
+    .about,
+    .activities,
+    .location,
+    .faq,
+    .tickets,
+    .contact{
+        padding: 80px 6%;
+    }
+
+    .about,
+    .location{
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .about-image img{
+        width: 100%;
+    }
+
+    .about-text h2,
+    .activities h2,
+    .location-text h2,
+    .faq h2,
+    .tickets h2,
+    .contact h2{
+        font-size: 2.2rem;
+    }
+
+    .about-text p,
+    .location-text p{
+        font-size: 1.2rem;
+    }
+
+    .location-map{
+        min-width: 100%;
+    }
+
+    .card,
+    .ticket-card,
+    .store-card{
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .card img{
+        height: 250px;
+    }
+
+    .faq-item summary{
+        font-size: 1.3rem;
+    }
+
+    .faq-item p{
+        font-size: 1.1rem;
+    }
+
+    .socials{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-logo{
+        flex-direction: column;
+    }
+
+    .footer-logo h3{
+        font-size: 2rem;
+    }
+
+    .footer-links{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .carousel-container{
+        gap: 10px;
+    }
+
+    .carousel-btn{
+        font-size: 2.5rem;
+    }
+
+    .merch-slider{
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .checkout h1,
+    .orders h1,
+    .confirmation-card h1{
+        font-size: 2.2rem;
+    }
+
+}

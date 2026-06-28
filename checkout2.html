@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Método de Pago</title>
+
+    <link rel="icon" type="image/png" href="imagenes/logo.png">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+            <img src="imagenes/logo.png" alt="Logo Medievhalia">
+            <span>Medievhalia</span>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+        </ul>
+
+    </nav>
+
+    <section class="checkout">
+
+        <h1>Método de Pago</h1>
+
+        <p>
+            Completa la información para finalizar tu compra.
+        </p>
+
+        <form class="checkout-form">
+
+            <input type="text" placeholder="Número de Tarjeta">
+
+            <input type="text" placeholder="Nombre del Titular">
+
+            <input type="text" placeholder="Fecha de Vencimiento (MM/AA)">
+
+            <input type="text" placeholder="CVV">
+
+            <div class="payment-methods">
+
+                <h3>Métodos disponibles</h3>
+
+                <div class="payment-options">
+
+                    <label>
+                        <input type="radio" name="pago">
+                        Visa
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pago">
+                        Mastercard
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pago">
+                        Mercado Pago
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pago">
+                        Transferencia Bancaria
+                    </label>
+
+                </div>
+
+            </div>
+
+            <a href="checkout3.html" class="checkout-next">
+                Confirmar compra →
+            </a>
+
+        </form>
+
+    </section>
+
+</body>
+</html>
