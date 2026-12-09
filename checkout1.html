@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Datos Personales</title>
+
+    <link rel="icon" type="image/png" href="imagenes/logo.png">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+            <img src="imagenes/logo.png" alt="Logo Medievhalia">
+            <span>Medievhalia</span>
+        </div>
+
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul id="menu-principal">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+    <li><a href="carrito.html" class="cart-link"><i class="fa-solid fa-cart-shopping"></i> Carrito <span class="cart-count" aria-live="polite">0</span></a></li>
+        </ul>
+
+    </nav>
+
+    <section class="checkout">
+
+        <h1>Datos Personales</h1>
+
+        <p>
+            Completa tus datos para continuar con la compra.
+        </p>
+
+        <form class="checkout-form" id="form-datos">
+
+            <div class="field"><label for="nombre-y-apellido">Nombre y Apellido</label><input type="text" id="nombre-y-apellido" name="nombre-y-apellido" autocomplete="name" required></div>
+
+            <div class="field"><label for="correo-electronico">Correo Electrónico</label><input type="email" id="correo-electronico" name="correo-electronico" autocomplete="email" required></div>
+
+            <div class="field"><label for="telefono">Teléfono</label><input type="tel" id="telefono" name="telefono" autocomplete="tel" required></div>
+
+            <div class="field"><label for="direccion">Dirección</label><input type="text" id="direccion" name="direccion" autocomplete="street-address" required></div>
+
+            <div class="field"><label for="ciudad">Ciudad</label><input type="text" id="ciudad" name="ciudad" autocomplete="address-level2" required></div>
+
+            <button type="submit" class="checkout-next">
+                Continuar al pago →
+            </button>
+
+        </form>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
